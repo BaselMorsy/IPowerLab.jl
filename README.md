@@ -1,3 +1,5 @@
+
+
 # IPowerLab
 
 [![Build Status](https://github.com/BaselMorsy/IPowerLab.jl/actions/workflows/CI.yml/badge.svg?branch=master)](https://github.com/BaselMorsy/IPowerLab.jl/actions/workflows/CI.yml?query=branch%3Amaster)
@@ -9,4 +11,4 @@ IPowerLab or IPL (stands for Intelligent Power Lab), is a Julia package for powe
 
 In REPL type:
 
-`julia>] add https://github.com/BaselMorsy/IPowerLab.jl`
+`] add https://github.com/BaselMorsy/IPowerLab.jl`
